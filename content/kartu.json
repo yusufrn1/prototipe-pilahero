@@ -1,0 +1,614 @@
+[
+  {
+    "id": "botol-air-mineral",
+    "nama": "Botol air mineral",
+    "gambar": "i-botol",
+    "altText": "Botol plastik bening berlabel biru",
+    "kategori": "BS-PET",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Botol plastik bisa ditabung. Buang sisa airnya dulu.",
+    "alasanSmp": "Botol bening ini PET. Kosongkan, lalu pipihkan supaya hemat tempat.",
+    "langkahPersiapan": "Kosongkan dan pipihkan.",
+    "siapSetor": true,
+    "catatanSetor": "Kosong dan pipih, langsung siap disetor.",
+    "pakaiUlang": "aman",
+    "catatanPakaiUlang": "Botol yang sudah dibilas bisa jadi pot tanaman atau celengan.",
+    "jadiProduk": "Serat untuk kaos atau tas",
+    "jadiProdukGambar": "i-kaos",
+    "alternatifKurangi": "Bawa botol minum dari rumah.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "botol-teh-sisa",
+    "nama": "Botol teh dengan sisa minuman",
+    "gambar": "i-botol-teh",
+    "altText": "Botol plastik berisi sisa teh cokelat",
+    "kategori": "BS-PET",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Buang sisa tehnya dan bilas, baru botolnya bisa ditabung.",
+    "alasanSmp": "Masuk PET, tapi bilas dulu. Botol berisi cairan bisa ditolak bank sampah.",
+    "langkahPersiapan": "Buang sisa minuman lalu bilas.",
+    "siapSetor": false,
+    "catatanSetor": "Sisa cairan bikin bau dan mengotori barang lain. Minta dibilas dulu.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "botol-soda-besar",
+    "nama": "Botol soda 1,5 liter",
+    "gambar": "i-botol",
+    "altText": "Botol plastik bening besar",
+    "kategori": "BS-PET",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Botol plastik besar juga bisa ditabung.",
+    "alasanSmp": "Botol minuman bening berukuran besar tetap PET. Lepas tutupnya dan pipihkan.",
+    "langkahPersiapan": "Lepas tutup dan pipihkan.",
+    "siapSetor": true,
+    "catatanSetor": "Kosong dan pipih, siap disetor.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "botol-minyak-goreng",
+    "nama": "Botol minyak goreng bekas",
+    "gambar": "i-botol-minyak",
+    "altText": "Botol plastik kuning dengan sisa minyak",
+    "kategori": "BS-PET",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Tiriskan minyaknya dulu, baru botolnya bisa ditabung.",
+    "alasanSmp": "Botolnya PET, tapi sisa minyak harus ditiriskan dulu. Minyak bekas jangan dibuang ke saluran air.",
+    "langkahPersiapan": "Tiriskan minyak dan lap bagian dalam.",
+    "siapSetor": false,
+    "catatanSetor": "Sisa minyak mengotori plastik lain. Tiriskan dan lap dulu.",
+    "statusData": "perlu_cek",
+    "sumber": "Belum pasti semua bank sampah menerima botol bekas minyak. Tanyakan ke mitra."
+  },
+  {
+    "id": "kardus-bekas",
+    "nama": "Kardus bekas",
+    "gambar": "i-kardus",
+    "altText": "Kotak kardus cokelat",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Kardus kering bisa ditabung. Lipat supaya rapi.",
+    "alasanSmp": "Kardus kering masuk BS-KRT. Lipat pipih supaya hemat tempat.",
+    "langkahPersiapan": "Lipat pipih.",
+    "siapSetor": true,
+    "catatanSetor": "Kering dan terlipat, langsung siap disetor.",
+    "pakaiUlang": "aman",
+    "catatanPakaiUlang": "Kardus kering bisa jadi rak atau kotak penyimpanan.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "koran-lama",
+    "nama": "Koran lama",
+    "gambar": "i-koran",
+    "altText": "Lembaran koran terlipat",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Koran kering termasuk kertas, bisa ditabung.",
+    "alasanSmp": "Kertas koran kering masuk BS-KRT. Ikat bertumpuk supaya rapi.",
+    "siapSetor": true,
+    "catatanSetor": "Kering dan terikat rapi, siap disetor.",
+    "pakaiUlang": "aman",
+    "catatanPakaiUlang": "Koran bisa jadi bungkus kado atau alas kerajinan.",
+    "jadiProduk": "Kardus baru",
+    "jadiProdukGambar": "i-kardus",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kertas-ulangan",
+    "nama": "Kertas ulangan bekas",
+    "gambar": "i-kertas",
+    "altText": "Lembar kertas bergaris dengan tulisan",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Kertas kering bisa ditabung.",
+    "alasanSmp": "Kertas kering dan bersih masuk BS-KRT. Lepas stapler-nya dulu.",
+    "langkahPersiapan": "Lepas stapler.",
+    "siapSetor": true,
+    "catatanSetor": "Kering dan bersih, langsung siap disetor.",
+    "pakaiUlang": "aman",
+    "catatanPakaiUlang": "Halaman belakang yang masih kosong bisa dipakai untuk coret-coretan.",
+    "jadiProduk": "Buku tulis daur ulang",
+    "jadiProdukGambar": "i-buku",
+    "statusData": "contoh"
+  },
+  {
+    "id": "buku-tulis-bekas",
+    "nama": "Buku tulis bekas",
+    "gambar": "i-buku",
+    "altText": "Buku tulis bersampul biru",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Buku tulis yang sudah penuh bisa ditabung.",
+    "alasanSmp": "Buku tulis masuk BS-KRT. Lepas sampul plastiknya dulu.",
+    "langkahPersiapan": "Lepas sampul plastik.",
+    "siapSetor": true,
+    "catatanSetor": "Sampul plastik sudah dilepas, siap disetor.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "majalah-bekas",
+    "nama": "Majalah bekas",
+    "gambar": "i-koran",
+    "altText": "Majalah bergambar terlipat",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Majalah termasuk kertas, bisa ditabung.",
+    "alasanSmp": "Walau mengilap, majalah tetap kertas dan masuk BS-KRT. Lepas plastik pembungkusnya.",
+    "langkahPersiapan": "Lepas plastik pembungkus.",
+    "siapSetor": true,
+    "catatanSetor": "Plastik pembungkus sudah dilepas, siap disetor.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kardus-basah",
+    "nama": "Kardus basah kena hujan",
+    "gambar": "i-kardus-basah",
+    "altText": "Kardus cokelat dengan bercak air",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Jemur kardus basah sampai kering, baru ditabung.",
+    "alasanSmp": "Tetap BS-KRT, tapi harus kering dulu sebelum disetor.",
+    "langkahPersiapan": "Jemur sampai kering.",
+    "siapSetor": false,
+    "catatanSetor": "Kardus basah cepat rusak dan mengotori tumpukan kertas. Keringkan dulu.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kertas-campur-nasi",
+    "nama": "Kertas pembungkus dengan sisa nasi",
+    "gambar": "i-kertas-nasi",
+    "altText": "Kertas pembungkus nasi dengan sisa makanan",
+    "kategori": "BS-KRT",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Buang sisa nasinya dulu, ya.",
+    "alasanSmp": "Bagian kertas yang bersih masuk BS-KRT setelah sisa nasinya dibuang. Bagian yang berminyak jadi residu.",
+    "langkahPersiapan": "Buang sisa makanan dan sobek bagian yang berminyak.",
+    "siapSetor": false,
+    "catatanSetor": "Pisahkan sisa makanan dulu. Sisa nasi bikin kertas lain ikut busuk.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kardus-berminyak",
+    "nama": "Kardus bekas gorengan",
+    "gambar": "i-kardus-minyak",
+    "altText": "Kardus dengan noda minyak gelap",
+    "kategori": "NON",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Kardus yang kena minyak tidak bisa ditabung.",
+    "alasanSmp": "Kertas yang menyerap minyak tidak laku didaur ulang. Sobek bagian yang bersih saja untuk BS-KRT.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kaleng-minuman",
+    "nama": "Kaleng minuman",
+    "gambar": "i-kaleng",
+    "altText": "Kaleng minuman merah",
+    "kategori": "BS-LGM",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Kaleng itu logam, bisa ditabung.",
+    "alasanSmp": "Kaleng aluminium masuk BS-LGM. Kosongkan lalu pipihkan.",
+    "langkahPersiapan": "Kosongkan dan pipihkan.",
+    "siapSetor": true,
+    "catatanSetor": "Kosong dan pipih, siap disetor.",
+    "pakaiUlang": "dengan_bantuan",
+    "catatanPakaiUlang": "Bisa jadi tempat pensil, tapi pinggirnya tajam. Minta bantuan orang dewasa.",
+    "jadiProduk": "Kaleng baru",
+    "jadiProdukGambar": "i-kaleng",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kaleng-penyok",
+    "nama": "Kaleng minuman penyok",
+    "gambar": "i-kaleng",
+    "altText": "Kaleng minuman yang penyok",
+    "kategori": "BS-LGM",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Kaleng penyok tetap bisa ditabung.",
+    "alasanSmp": "Kaleng tetap logam walau penyok. Pipihkan sekalian supaya hemat tempat.",
+    "siapSetor": true,
+    "catatanSetor": "Logam tetap diterima walau penyok. langsung siap disetor.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kaleng-susu",
+    "nama": "Kaleng susu kental manis",
+    "gambar": "i-kaleng-susu",
+    "altText": "Kaleng susu putih biru",
+    "kategori": "BS-LGM",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Kaleng susu itu logam. Bilas dulu, lalu bisa ditabung.",
+    "alasanSmp": "Kaleng susu masuk BS-LGM. Bilas sisa susunya supaya tidak dikerubungi semut.",
+    "langkahPersiapan": "Bilas sisa susu.",
+    "siapSetor": false,
+    "catatanSetor": "Sisa susu bikin bau dan dikerubungi semut. Bilas dulu.",
+    "pakaiUlang": "dengan_bantuan",
+    "catatanPakaiUlang": "Aman jadi tempat alat tulis asal pinggir tajamnya ditutup lakban oleh orang dewasa.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kaleng-sarden",
+    "nama": "Kaleng sarden bekas",
+    "gambar": "i-kaleng-sarden",
+    "altText": "Kaleng pipih bekas ikan sarden",
+    "kategori": "BS-LGM",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Cuci kaleng sarden dulu, baru ditabung.",
+    "alasanSmp": "Kaleng sarden masuk BS-LGM, tapi minyak dan sisa ikannya harus dicuci.",
+    "langkahPersiapan": "Cuci minyak dan sisa ikan.",
+    "siapSetor": false,
+    "catatanSetor": "Sisa ikan cepat bau. Cuci dulu sebelum disetor.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "tutup-botol-logam",
+    "nama": "Tutup botol dari logam",
+    "gambar": "i-tutup",
+    "altText": "Beberapa tutup botol logam bergerigi",
+    "kategori": "BS-LGM",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Tutup logam bisa ditabung kalau dikumpulkan.",
+    "alasanSmp": "Tutup botol dari logam masuk BS-LGM. Kumpulkan dalam kaleng supaya tidak tercecer.",
+    "siapSetor": true,
+    "catatanSetor": "Sudah dikumpulkan, siap disetor.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "bungkus-keripik",
+    "nama": "Bungkus keripik",
+    "gambar": "i-ciki",
+    "altText": "Bungkus keripik kuning yang bagian dalamnya mengilap",
+    "kategori": "BS-MLB",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Bungkus keripik mengilap di dalam karena berlapis.",
+    "alasanSmp": "Bagian dalamnya mengilap karena lapisan aluminium, jadi kemasan berlapis, bukan plastik PET.",
+    "langkahPersiapan": "Kosongkan remah dan lipat.",
+    "siapSetor": true,
+    "catatanSetor": "Sudah kosong dan terlipat, siap disetor.",
+    "alternatifKurangi": "Pilih camilan tanpa bungkus, misalnya buah.",
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "sachet-kopi",
+    "nama": "Sachet kopi atau minuman",
+    "gambar": "i-sachet",
+    "altText": "Sachet kecil persegi panjang yang sudah disobek",
+    "kategori": "BS-MLB",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Sachet itu kemasan berlapis.",
+    "alasanSmp": "Sachet juga kemasan berlapis. Gunting sudutnya, kosongkan, lalu kumpulkan.",
+    "langkahPersiapan": "Kosongkan dan kumpulkan.",
+    "siapSetor": true,
+    "catatanSetor": "Kosong dan terkumpul, siap disetor.",
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "kotak-susu-uht",
+    "nama": "Kotak susu UHT",
+    "gambar": "i-kotak-susu",
+    "altText": "Kotak susu kecil dengan sedotan",
+    "kategori": "BS-MLB",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Kotak susu terdiri atas beberapa lapisan.",
+    "alasanSmp": "Kotak susu UHT terdiri atas kertas, plastik, dan aluminium, jadi kemasan berlapis. Bilas dan pipihkan.",
+    "langkahPersiapan": "Bilas dan pipihkan.",
+    "siapSetor": true,
+    "catatanSetor": "Sudah dibilas dan dipipihkan, siap disetor.",
+    "alternatifKurangi": "Bawa susu atau minuman dalam botol dari rumah.",
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "bungkus-mi-instan",
+    "nama": "Bungkus mi instan",
+    "gambar": "i-mi",
+    "altText": "Bungkus mi instan merah",
+    "kategori": "BS-MLB",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Bungkus mi termasuk kemasan berlapis.",
+    "alasanSmp": "Bungkus mi instan termasuk kemasan berlapis. Kosongkan bumbu yang tersisa.",
+    "siapSetor": true,
+    "catatanSetor": "Kosong dan kering, siap disetor.",
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "bungkus-permen",
+    "nama": "Bungkus permen",
+    "gambar": "i-permen",
+    "altText": "Bungkus permen kecil berwarna",
+    "kategori": "BS-MLB",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Bungkus permen kecil biasanya berlapis.",
+    "alasanSmp": "Banyak bungkus permen berlapis. Karena kecil, kumpulkan dalam satu kantong supaya tidak tercecer.",
+    "statusData": "perlu_cek",
+    "sumber": "Bahan bungkus permen beragam. Perlu dicek ke bank sampah mitra."
+  },
+  {
+    "id": "kulit-pisang",
+    "nama": "Kulit pisang",
+    "gambar": "i-pisang",
+    "altText": "Kulit pisang kuning",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Kulit pisang jadi kompos, bukan ditabung.",
+    "alasanSmp": "Sisa buah dikompos, bukan disetor ke bank sampah.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "sisa-nasi",
+    "nama": "Sisa nasi dan lauk",
+    "gambar": "i-nasi",
+    "altText": "Piring dengan sisa nasi",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Sisa nasi bisa jadi kompos. Ambil makanan secukupnya, ya.",
+    "alasanSmp": "Sisa makanan dikompos. Lebih baik lagi: ambil secukupnya supaya tidak bersisa.",
+    "alternatifKurangi": "Ambil makanan secukupnya.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "tisu-bekas",
+    "nama": "Tisu bekas",
+    "gambar": "i-tisu",
+    "altText": "Tisu kusut",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Tisu kotor tidak bisa didaur ulang.",
+    "alasanSmp": "Tisu bekas pakai tergolong residu karena kotor dan seratnya terlalu pendek untuk didaur ulang.",
+    "alternatifKurangi": "Bawa sapu tangan atau lap kain.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "daun-kering",
+    "nama": "Daun kering",
+    "gambar": "i-daun",
+    "altText": "Daun hijau kecokelatan",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Daun kering bisa jadi kompos.",
+    "alasanSmp": "Daun kering bahan kompos yang baik. Tidak perlu disetor ke bank sampah.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "kulit-telur",
+    "nama": "Kulit telur",
+    "gambar": "i-telur",
+    "altText": "Pecahan kulit telur",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Kulit telur jadi kompos.",
+    "alasanSmp": "Kulit telur bisa dihancurkan dan dicampur ke kompos.",
+    "statusData": "contoh"
+  },
+  {
+    "id": "wadah-styrofoam",
+    "nama": "Wadah styrofoam bekas",
+    "gambar": "i-styro",
+    "altText": "Kotak makanan putih dari styrofoam",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Styrofoam sulit didaur ulang, jadi tidak bisa ditabung.",
+    "alasanSmp": "Styrofoam umumnya tidak diterima bank sampah dan jadi residu. Lebih baik pakai kotak bekal.",
+    "alternatifKurangi": "Bawa kotak bekal.",
+    "statusData": "perlu_cek",
+    "sumber": "Kebijakan bank sampah tentang styrofoam perlu dicek ke mitra."
+  },
+  {
+    "id": "sedotan-plastik",
+    "nama": "Sedotan plastik",
+    "gambar": "i-sedotan",
+    "altText": "Sedotan plastik merah",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Sedotan terlalu kecil, biasanya tidak diterima bank sampah.",
+    "alasanSmp": "Sedotan kecil dan ringan sehingga biasanya jadi residu. Cara terbaik: tidak memakainya.",
+    "alternatifKurangi": "Minum langsung dari gelas.",
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "kresek-kotor",
+    "nama": "Kantong plastik kotor bekas lauk",
+    "gambar": "i-kresek",
+    "altText": "Kantong plastik putih yang kotor",
+    "kategori": "NON",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Plastik kotor tidak bisa ditabung.",
+    "alasanSmp": "Plastik tipis yang kotor biasanya jadi residu. Kalau bersih dan kering, tanyakan ke bank sampahmu.",
+    "alternatifKurangi": "Bawa tas kain atau wadah sendiri.",
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "baterai-bekas",
+    "nama": "Baterai bekas",
+    "gambar": "i-baterai",
+    "altText": "Baterai silinder hitam kuning",
+    "kategori": "NON",
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 2,
+    "alasanSd": "Baterai berbahaya. Kumpulkan di kotak khusus, jangan dibuang sembarangan.",
+    "alasanSmp": "Baterai termasuk limbah B3. Kumpulkan di kotak khusus, jangan dibongkar atau dibakar.",
+    "pakaiUlang": "tidak",
+    "catatanPakaiUlang": "Baterai termasuk B3. Kumpulkan di kotak khusus, jangan dibongkar.",
+    "b3": true,
+    "statusData": "contoh"
+  },
+  {
+    "id": "botol-oli",
+    "nama": "Botol bekas oli",
+    "gambar": "i-oli",
+    "altText": "Botol oli hitam bertutup merah",
+    "kategori": "NON",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Botol oli berbahaya, jangan dipakai lagi.",
+    "alasanSmp": "Sisa oli termasuk limbah B3. Botolnya tidak disetor ke bank sampah biasa.",
+    "pakaiUlang": "tidak",
+    "catatanPakaiUlang": "Sisa oli termasuk limbah B3. Jangan dipakai ulang, serahkan ke pengepul B3.",
+    "b3": true,
+    "statusData": "contoh"
+  },
+  {
+    "id": "botol-obat-sirup",
+    "nama": "Botol obat sirup bekas",
+    "gambar": "i-sirup",
+    "altText": "Botol obat sirup cokelat berlabel putih",
+    "kategori": "NON",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Botol obat jangan dipakai lagi.",
+    "alasanSmp": "Sisa obat termasuk limbah B3 rumah tangga. Tanyakan cara membuangnya ke puskesmas atau apotek.",
+    "pakaiUlang": "tidak",
+    "catatanPakaiUlang": "Jangan dipakai untuk wadah makanan atau minuman, sisa obat bisa berbahaya.",
+    "b3": true,
+    "statusData": "perlu_cek",
+    "sumber": "Cara pembuangan obat di Cilegon perlu dicek ke Dinas Kesehatan atau DLH."
+  },
+  {
+    "id": "kaleng-cat",
+    "nama": "Kaleng bekas cat",
+    "gambar": "i-kaleng-cat",
+    "altText": "Kaleng cat dengan tetesan cat biru",
+    "kategori": "NON",
+    "jenjang": [
+      "smp"
+    ],
+    "kesulitan": 3,
+    "alasanSd": "Kaleng cat berbahaya, jangan dipakai lagi.",
+    "alasanSmp": "Sisa cat termasuk limbah B3, jadi kalengnya tidak masuk BS-LGM biasa.",
+    "pakaiUlang": "tidak",
+    "catatanPakaiUlang": "Sisa cat termasuk B3. Jangan dijadikan wadah, apalagi untuk makanan.",
+    "b3": true,
+    "statusData": "perlu_cek"
+  },
+  {
+    "id": "toples-kaca",
+    "nama": "Toples kaca bekas selai",
+    "gambar": "i-toples",
+    "altText": "Toples kaca bening bertutup merah",
+    "kategori": null,
+    "jenjang": [
+      "sd",
+      "smp"
+    ],
+    "kesulitan": 1,
+    "alasanSd": "Toples kaca bisa dicuci dan dipakai lagi.",
+    "alasanSmp": "Toples kaca bisa dipakai ulang. Kategori kaca belum ada di kamus bank sampah kita.",
+    "pakaiUlang": "aman",
+    "catatanPakaiUlang": "Setelah dicuci, toples kaca aman jadi wadah.",
+    "statusData": "perlu_cek",
+    "sumber": "Kategori kaca belum ada di 4 kode wireframe. Tanyakan ke mitra apakah perlu kategori BS-KCA."
+  }
+]

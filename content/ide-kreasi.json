@@ -1,0 +1,62 @@
+[
+  {
+    "id": "botol-jadi-pot",
+    "kartu": "botol-air-mineral",
+    "hasil": "Pot tanaman",
+    "gambarHasil": "i-pot",
+    "langkah": [
+      "Bilas botol sampai bersih",
+      "Minta orang dewasa memotong botol",
+      "Lubangi bagian bawah untuk air",
+      "Isi tanah lalu tanam biji"
+    ],
+    "butuhDewasa": true,
+    "jenjang": ["sd", "smp"],
+    "statusData": "contoh"
+  },
+  {
+    "id": "kaleng-jadi-tempat-pensil",
+    "kartu": "kaleng-susu",
+    "hasil": "Tempat pensil",
+    "gambarHasil": "i-pensil",
+    "langkah": [
+      "Bilas dan keringkan kaleng",
+      "Minta orang dewasa menutup pinggir tajam dengan lakban",
+      "Hias kaleng dengan kertas bekas"
+    ],
+    "butuhDewasa": true,
+    "catatanAman": "Pinggir kaleng tajam. Lakban dipasang oleh orang dewasa.",
+    "jenjang": ["sd", "smp"],
+    "statusData": "contoh"
+  },
+  {
+    "id": "kardus-jadi-rak",
+    "kartu": "kardus-bekas",
+    "hasil": "Rak buku mini",
+    "gambarHasil": "i-rak",
+    "langkah": [
+      "Pilih kardus yang kering dan kuat",
+      "Minta orang dewasa memotong sekat",
+      "Rekatkan sekat di dalam kardus",
+      "Hias dengan kertas bekas"
+    ],
+    "butuhDewasa": true,
+    "jenjang": ["sd", "smp"],
+    "statusData": "contoh"
+  },
+  {
+    "id": "koran-jadi-bungkus-kado",
+    "kartu": "koran-lama",
+    "hasil": "Bungkus kado",
+    "gambarHasil": "i-kado",
+    "langkah": [
+      "Pilih koran yang bersih dan kering",
+      "Lipat koran mengikuti bentuk kado",
+      "Rekatkan dengan selotip",
+      "Ikat dengan tali bekas"
+    ],
+    "butuhDewasa": false,
+    "jenjang": ["sd", "smp"],
+    "statusData": "contoh"
+  }
+]

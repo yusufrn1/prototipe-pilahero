@@ -1,0 +1,23 @@
+{
+  "name": "@pilahero/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skema data, aturan pemilihan kartu, dan skor yang dipakai bersama oleh web dan API.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./paket-bawaan": "./src/paket-bawaan.ts"
+  },
+  "scripts": {
+    "cek-konten": "tsx scripts/cek-konten.ts",
+    "uji": "vitest run",
+    "cek-tipe": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "vitest": "^5.1.2"
+  }
+}

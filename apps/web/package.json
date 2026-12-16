@@ -1,0 +1,27 @@
+{
+  "name": "@pilahero/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PWA Pilahero: Markas, empat mini game, Misi Kelas, dasbor guru, dan Mode Proyektor.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "cek-tipe": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@pilahero/shared": "*",
+    "idb-keyval": "^6.2.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "vite": "^8.0.0",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

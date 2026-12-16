@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pilah-sd-1", "game": "pilah", "jenjang": "sd", "nomor": 1, "judul": "Dua tong di rumah",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "sd2", "pertanyaan": "Sampah ini masuk tong mana?", "jumlah": 6, "kesulitanMaks": 1 }]
+  },
+  {
+    "id": "pilah-sd-2", "game": "pilah", "jenjang": "sd", "nomor": 2, "judul": "Dua tong di kantin",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "sd2", "pertanyaan": "Sampah ini masuk tong mana?", "jumlah": 8, "kesulitanMaks": 2 }]
+  },
+  {
+    "id": "pilah-sd-3", "game": "pilah", "jenjang": "sd", "nomor": 3, "judul": "Kenalan dengan kategori bank sampah",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "kategori", "pertanyaan": "Masuk kategori bank sampah yang mana?", "jumlah": 8, "kesulitanMaks": 2 }]
+  },
+  {
+    "id": "pilah-smp-1", "game": "pilah", "jenjang": "smp", "nomor": 1, "judul": "Kantin sekolah",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "kategori", "pertanyaan": "Masuk kategori bank sampah yang mana?", "jumlah": 8, "kesulitanMaks": 2 }]
+  },
+  {
+    "id": "pilah-smp-2", "game": "pilah", "jenjang": "smp", "nomor": 2, "judul": "Kemasan yang membingungkan",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "kategori", "pertanyaan": "Masuk kategori bank sampah yang mana?", "jumlah": 10, "kesulitanMin": 2 }]
+  },
+  {
+    "id": "kurangi-sd-1", "game": "kurangi", "jenjang": "sd", "nomor": 1, "judul": "Satu hari di sekolah",
+    "tahap": [{ "interaksi": "meteran", "pertanyaan": "Mana yang kamu pilih?", "kantong": 8 }]
+  },
+  {
+    "id": "kurangi-smp-1", "game": "kurangi", "jenjang": "smp", "nomor": 1, "judul": "Acara perpisahan kelas",
+    "tahap": [{ "interaksi": "meteran", "pertanyaan": "Acara perpisahan kelas, 30 siswa. Pilih satu untuk tiap kebutuhan.", "kantong": 10, "kas": 300000 }]
+  },
+  {
+    "id": "pakai-sd-1", "game": "pakai", "jenjang": "sd", "nomor": 1, "judul": "Bengkel barang bekas",
+    "tahap": [
+      { "interaksi": "cocokkan", "sumber": "ide_kreasi", "pertanyaan": "Barang bekas ini bisa jadi apa? Ketuk barang, lalu ketuk benda barunya.", "jumlah": 3 },
+      { "interaksi": "urutkan", "sumber": "ide_kreasi" }
+    ]
+  },
+  {
+    "id": "pakai-smp-1", "game": "pakai", "jenjang": "smp", "nomor": 1, "judul": "Aman atau tidak?",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "pakai_ulang", "pertanyaan": "Aman dipakai ulang untuk kerajinan atau wadah?", "jumlah": 8 }]
+  },
+  {
+    "id": "daur-sd-1", "game": "daur", "jenjang": "sd", "nomor": 1, "judul": "Ikuti botol plastik",
+    "tahap": [
+      { "interaksi": "urutkan", "sumber": "urutan", "urutanId": "perjalanan-botol" },
+      { "interaksi": "cocokkan", "sumber": "daur_ulang", "pertanyaan": "Setelah didaur ulang, jadi apa? Ketuk bahan, lalu ketuk hasilnya.", "jumlah": 3 }
+    ]
+  },
+  {
+    "id": "daur-smp-1", "game": "daur", "jenjang": "smp", "nomor": 1, "judul": "Meja bank sampah",
+    "tahap": [{ "interaksi": "pilih_satu", "mode": "meja_bank", "pertanyaan": "Kamu petugas meja bank sampah. Terima atau minta disiapkan dulu?", "jumlah": 8 }]
+  },
+  {
+    "id": "daur-smp-2", "game": "daur", "jenjang": "smp", "nomor": 2, "judul": "Perjalanan kertas",
+    "tahap": [{ "interaksi": "urutkan", "sumber": "urutan", "urutanId": "perjalanan-kertas" }]
+  }
+]

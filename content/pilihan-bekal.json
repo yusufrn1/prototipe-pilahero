@@ -1,0 +1,32 @@
+[
+  { "id": "sd-minum-kemasan", "situasi": "sd-minum", "judulSituasi": "Minum di sekolah", "label": "Air kemasan dari warung", "gambar": "i-botol", "poinSampah": 2, "biayaContoh": 0, "alasan": "Botolnya jadi sampah. Botol minum dari rumah bisa dipakai setiap hari.", "jenjang": ["sd"], "kartu": "botol-air-mineral", "statusData": "contoh" },
+  { "id": "sd-minum-botol-rumah", "situasi": "sd-minum", "judulSituasi": "Minum di sekolah", "label": "Botol minum dari rumah", "gambar": "i-tumbler", "poinSampah": 0, "biayaContoh": 0, "alasan": "Tidak ada sampah baru, dan gratis.", "jenjang": ["sd"], "statusData": "contoh" },
+
+  { "id": "sd-makan-styrofoam", "situasi": "sd-makan", "judulSituasi": "Makan siang", "label": "Nasi dalam styrofoam", "gambar": "i-styro", "poinSampah": 3, "biayaContoh": 0, "alasan": "Styrofoam sulit didaur ulang. Kotak bekal bisa dicuci dan dipakai lagi.", "jenjang": ["sd"], "kartu": "wadah-styrofoam", "statusData": "contoh" },
+  { "id": "sd-makan-kotak-bekal", "situasi": "sd-makan", "judulSituasi": "Makan siang", "label": "Nasi dalam kotak bekal", "gambar": "i-kotak", "poinSampah": 0, "biayaContoh": 0, "alasan": "Kotak bekal dipakai berulang, tidak ada sampah.", "jenjang": ["sd"], "statusData": "contoh" },
+
+  { "id": "sd-jajan-permen", "situasi": "sd-jajan", "judulSituasi": "Jajan", "label": "Lima permen berbungkus", "gambar": "i-permen", "poinSampah": 2, "biayaContoh": 0, "alasan": "Setiap bungkus kecil menambah sampah.", "jenjang": ["sd"], "kartu": "bungkus-permen", "statusData": "contoh" },
+  { "id": "sd-jajan-pisang", "situasi": "sd-jajan", "judulSituasi": "Jajan", "label": "Satu buah pisang", "gambar": "i-pisang", "poinSampah": 1, "biayaContoh": 0, "alasan": "Kulitnya bisa jadi kompos.", "jenjang": ["sd"], "kartu": "kulit-pisang", "statusData": "contoh" },
+
+  { "id": "sd-esteh-sedotan", "situasi": "sd-esteh", "judulSituasi": "Minum es teh", "label": "Pakai sedotan plastik", "gambar": "i-sedotan", "poinSampah": 1, "biayaContoh": 0, "alasan": "Sedotan dipakai sebentar lalu dibuang.", "jenjang": ["sd"], "kartu": "sedotan-plastik", "statusData": "contoh" },
+  { "id": "sd-esteh-gelas", "situasi": "sd-esteh", "judulSituasi": "Minum es teh", "label": "Minum langsung dari gelas", "gambar": "i-gelas", "poinSampah": 0, "biayaContoh": 0, "alasan": "Tidak perlu sedotan, tidak ada sampah.", "jenjang": ["sd"], "statusData": "contoh" },
+
+  { "id": "sd-belanja-kresek", "situasi": "sd-belanja", "judulSituasi": "Belanja ke warung", "label": "Minta kantong plastik baru", "gambar": "i-kresek", "poinSampah": 2, "biayaContoh": 0, "alasan": "Kantong plastik baru cepat jadi sampah.", "jenjang": ["sd"], "statusData": "contoh" },
+  { "id": "sd-belanja-tas-kain", "situasi": "sd-belanja", "judulSituasi": "Belanja ke warung", "label": "Bawa tas kain", "gambar": "i-taskain", "poinSampah": 0, "biayaContoh": 0, "alasan": "Tas kain bisa dipakai berkali-kali.", "jenjang": ["sd"], "statusData": "contoh" },
+
+  { "id": "smp-minum-gelas-kemasan", "situasi": "smp-minuman", "judulSituasi": "Minuman", "label": "30 air gelas kemasan", "gambar": "i-gelas", "poinSampah": 4, "biayaContoh": 30000, "alasan": "Murah, tapi 30 gelas dan sedotan jadi sampah.", "jenjang": ["smp"], "statusData": "contoh" },
+  { "id": "smp-minum-galon", "situasi": "smp-minuman", "judulSituasi": "Minuman", "label": "Galon isi ulang, siswa bawa botol", "gambar": "i-tumbler", "poinSampah": 0, "biayaContoh": 20000, "alasan": "Paling sedikit sampah, tapi perlu diumumkan sehari sebelumnya.", "jenjang": ["smp"], "statusData": "contoh" },
+  { "id": "smp-minum-teh-botol", "situasi": "smp-minuman", "judulSituasi": "Minuman", "label": "30 teh dalam botol PET", "gambar": "i-botol-teh", "poinSampah": 3, "biayaContoh": 120000, "alasan": "Botol PET bisa ditabung, tapi tetap jadi sampah dan harganya mahal.", "jenjang": ["smp"], "kartu": "botol-teh-sisa", "statusData": "contoh" },
+
+  { "id": "smp-makan-styrofoam", "situasi": "smp-makanan", "judulSituasi": "Makanan utama", "label": "Nasi kotak styrofoam", "gambar": "i-styro", "poinSampah": 4, "biayaContoh": 150000, "alasan": "Styrofoam sulit didaur ulang.", "jenjang": ["smp"], "kartu": "wadah-styrofoam", "statusData": "contoh" },
+  { "id": "smp-makan-kardus", "situasi": "smp-makanan", "judulSituasi": "Makanan utama", "label": "Nasi kotak kardus", "gambar": "i-kardus", "poinSampah": 2, "biayaContoh": 165000, "alasan": "Kardus yang kena minyak biasanya tidak laku di bank sampah.", "jenjang": ["smp"], "kartu": "kardus-berminyak", "statusData": "contoh" },
+  { "id": "smp-makan-prasmanan", "situasi": "smp-makanan", "judulSituasi": "Makanan utama", "label": "Prasmanan, siswa bawa wadah", "gambar": "i-kotak", "poinSampah": 0, "biayaContoh": 150000, "alasan": "Paling sedikit sampah, tapi perlu koordinasi wadah.", "jenjang": ["smp"], "statusData": "contoh" },
+
+  { "id": "smp-camilan-snack", "situasi": "smp-camilan", "judulSituasi": "Camilan", "label": "30 snack bungkus kecil", "gambar": "i-ciki", "poinSampah": 3, "biayaContoh": 60000, "alasan": "Kemasan berlapis paling sulit diolah.", "jenjang": ["smp"], "kartu": "bungkus-keripik", "statusData": "contoh" },
+  { "id": "smp-camilan-buah", "situasi": "smp-camilan", "judulSituasi": "Camilan", "label": "Buah potong dalam satu wadah", "gambar": "i-pisang", "poinSampah": 1, "biayaContoh": 70000, "alasan": "Sisa kulit bisa dikompos.", "jenjang": ["smp"], "statusData": "contoh" },
+  { "id": "smp-camilan-bawa-wadah", "situasi": "smp-camilan", "judulSituasi": "Camilan", "label": "Tiap siswa bawa camilan dalam wadah", "gambar": "i-kotak", "poinSampah": 0, "biayaContoh": 0, "alasan": "Tanpa biaya kas dan tanpa sampah baru, tapi perlu diumumkan dulu.", "jenjang": ["smp"], "statusData": "contoh" },
+  { "id": "smp-camilan-kue-daun", "situasi": "smp-camilan", "judulSituasi": "Camilan", "label": "Kue pasar berbungkus daun", "gambar": "i-daun", "poinSampah": 1, "biayaContoh": 60000, "alasan": "Daun pisang terurai alami.", "jenjang": ["smp"], "statusData": "contoh" },
+
+  { "id": "smp-alat-sendok-plastik", "situasi": "smp-alat-makan", "judulSituasi": "Alat makan", "label": "Sendok plastik sekali pakai", "gambar": "i-sendok", "poinSampah": 2, "biayaContoh": 10000, "alasan": "Murah, tapi langsung jadi sampah.", "jenjang": ["smp"], "statusData": "contoh" },
+  { "id": "smp-alat-bawa-sendiri", "situasi": "smp-alat-makan", "judulSituasi": "Alat makan", "label": "Bawa sendok sendiri", "gambar": "i-kotak", "poinSampah": 0, "biayaContoh": 0, "alasan": "Gratis dan tanpa sampah.", "jenjang": ["smp"], "statusData": "contoh" }
+]

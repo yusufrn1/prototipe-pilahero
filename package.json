@@ -1,0 +1,29 @@
+{
+  "name": "pilahero",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Game edukasi pilah sampah dan 3R untuk siswa SD dan SMP (prototipe mata kuliah Komputer dan Masyarakat).",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev --workspace @pilahero/api\" \"npm run dev --workspace @pilahero/web\"",
+    "dev:web": "npm run dev --workspace @pilahero/web",
+    "dev:api": "npm run dev --workspace @pilahero/api",
+    "db:naik": "docker compose up -d",
+    "db:siap": "npm run db:migrasi --workspace @pilahero/api && npm run db:seed --workspace @pilahero/api",
+    "cek-konten": "npm run cek-konten --workspace @pilahero/shared",
+    "uji": "npm run uji --workspace @pilahero/shared",
+    "cek-tipe": "npm run cek-tipe --workspaces --if-present",
+    "build": "npm run build --workspace @pilahero/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

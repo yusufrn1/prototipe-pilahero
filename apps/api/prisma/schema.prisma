@@ -1,0 +1,282 @@
+// Skema basis data Pilahero.
+// Prinsip: tabel konten bersifat publik; tabel operasional TIDAK menyimpan identitas siswa,
+// skor per anak, atau ID perangkat. Lihat docs/ARSITEKTUR.md.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum StatusData {
+  contoh
+  perlu_cek
+  terverifikasi
+}
+
+enum Jenjang {
+  sd
+  smp
+}
+
+enum PeranStaf {
+  guru
+  admin_sekolah
+  admin_dlh
+}
+
+enum SumberSesi {
+  perangkat
+  proyektor
+}
+
+enum JenisSekolah {
+  umum
+  khusus
+}
+
+// ========== KONTEN (publik, tanpa data pribadi) ==========
+
+model Kategori {
+  kode             String     @id
+  nama             String
+  keterangan       String
+  bentuk           String
+  warna            String
+  kelompokSd       String     @map("kelompok_sd")
+  bankSampah       Boolean    @map("bank_sampah")
+  urutan           Int
+  statusData       StatusData @default(contoh) @map("status_data")
+  sumber           String?
+  kartu            Kartu[]
+
+  @@map("kategori")
+}
+
+model Kartu {
+  id                String     @id
+  nama              String
+  gambar            String
+  altText           String     @map("alt_text")
+  kategoriKode      String?    @map("kategori_kode")
+  kategori          Kategori?  @relation(fields: [kategoriKode], references: [kode])
+  jenjang           Jenjang[]
+  kesulitan         Int        @db.SmallInt
+  alasanSd          String     @map("alasan_sd")
+  alasanSmp         String?    @map("alasan_smp")
+  langkahPersiapan  String?    @map("langkah_persiapan")
+  siapSetor         Boolean    @default(true) @map("siap_setor")
+  catatanSetor      String?    @map("catatan_setor")
+  pakaiUlang        String?    @map("pakai_ulang")
+  catatanPakaiUlang String?    @map("catatan_pakai_ulang")
+  b3                Boolean    @default(false)
+  jadiProduk        String?    @map("jadi_produk")
+  jadiProdukGambar  String?    @map("jadi_produk_gambar")
+  alternatifKurangi String?    @map("alternatif_kurangi")
+  statusData        StatusData @default(contoh) @map("status_data")
+  sumber            String?
+  aktif             Boolean    @default(true)
+  diperbarui        DateTime   @default(now()) @updatedAt
+
+  ideKreasi     IdeKreasi[]
+  pilihanBekal  PilihanBekal[]
+  statistikKelas StatistikKartuKelas[]
+
+  @@map("kartu")
+}
+
+model IdeKreasi {
+  id          String     @id
+  kartuId     String     @map("kartu_id")
+  kartu       Kartu      @relation(fields: [kartuId], references: [id])
+  hasil       String
+  gambarHasil String     @map("gambar_hasil")
+  langkah     String[]
+  butuhDewasa Boolean    @map("butuh_dewasa")
+  catatanAman String?    @map("catatan_aman")
+  jenjang     Jenjang[]
+  statusData  StatusData @default(contoh) @map("status_data")
+
+  @@map("ide_kreasi")
+}
+
+model PilihanBekal {
+  id           String     @id
+  situasi      String
+  judulSituasi String     @map("judul_situasi")
+  label        String
+  gambar       String
+  poinSampah   Int        @map("poin_sampah") @db.SmallInt
+  biayaContoh  Int        @map("biaya_contoh")
+  alasan       String
+  jenjang      Jenjang[]
+  kartuId      String?    @map("kartu_id")
+  kartu        Kartu?     @relation(fields: [kartuId], references: [id])
+  statusData   StatusData @default(contoh) @map("status_data")
+  urutan       Int        @default(0)
+
+  @@map("pilihan_bekal")
+}
+
+model UrutanLangkah {
+  id         String    @id
+  game       String
+  judul      String
+  pertanyaan String
+  langkah    String[]
+  tip        String
+  jenjang    Jenjang[]
+
+  @@map("urutan_langkah")
+}
+
+/// Level memilih kartu lewat aturan di kolom `tahap` (JSON), bukan daftar ID kartu.
+model Level {
+  id      String  @id
+  game    String
+  jenjang Jenjang
+  nomor   Int     @db.SmallInt
+  judul   String
+  tahap   Json
+
+  sesi SesiSelesai[]
+
+  @@unique([game, jenjang, nomor])
+  @@map("level")
+}
+
+model PaketKonten {
+  versi  Int      @id
+  hash   String
+  dibuat DateTime @default(now())
+
+  @@map("paket_konten")
+}
+
+// ========== OPERASIONAL ==========
+
+model Sekolah {
+  id    String       @id @default(uuid()) @db.Uuid
+  nama  String
+  jenis JenisSekolah @default(umum)
+  kota  String
+  aktif Boolean      @default(true)
+
+  staf  Staf[]
+  kelas Kelas[]
+
+  @@map("sekolah")
+}
+
+/// Hanya orang dewasa (guru, admin). Siswa tidak punya akun.
+model Staf {
+  id            String    @id @default(uuid()) @db.Uuid
+  sekolahId     String?   @map("sekolah_id") @db.Uuid
+  sekolah       Sekolah?  @relation(fields: [sekolahId], references: [id])
+  namaTampilan  String    @map("nama_tampilan")
+  email         String    @unique
+  hashSandi     String    @map("hash_sandi")
+  peran         PeranStaf @default(guru)
+  dibuat        DateTime  @default(now())
+  masukTerakhir DateTime? @map("masuk_terakhir")
+
+  sesiLogin SesiLogin[]
+  kelas     Kelas[]
+  jejak     JejakAudit[]
+
+  @@map("staf")
+}
+
+model SesiLogin {
+  /// Disimpan sebagai hash SHA-256 dari token cookie, bukan token aslinya.
+  id          String   @id
+  stafId      String   @map("staf_id") @db.Uuid
+  staf        Staf     @relation(fields: [stafId], references: [id], onDelete: Cascade)
+  kedaluwarsa DateTime
+
+  @@index([stafId])
+  @@map("sesi_login")
+}
+
+model Kelas {
+  id          String   @id @default(uuid()) @db.Uuid
+  sekolahId   String   @map("sekolah_id") @db.Uuid
+  sekolah     Sekolah  @relation(fields: [sekolahId], references: [id])
+  waliId      String   @map("wali_id") @db.Uuid
+  wali        Staf     @relation(fields: [waliId], references: [id])
+  nama        String
+  jenjang     Jenjang
+  tahunAjaran String   @map("tahun_ajaran")
+  kodeKelas   String   @unique @map("kode_kelas") @db.Char(6)
+  kodeAktif   Boolean  @default(true) @map("kode_aktif")
+  dibuat      DateTime @default(now())
+
+  misi      Misi[]
+  sesi      SesiSelesai[]
+  statistik StatistikKartuKelas[]
+
+  @@map("kelas")
+}
+
+model Misi {
+  id         String   @id @default(uuid()) @db.Uuid
+  kelasId    String   @map("kelas_id") @db.Uuid
+  kelas      Kelas    @relation(fields: [kelasId], references: [id], onDelete: Cascade)
+  game       String?
+  judul      String
+  mulai      DateTime @db.Date
+  selesai    DateTime @db.Date
+  targetSesi Int      @map("target_sesi")
+
+  @@index([kelasId, mulai])
+  @@map("misi")
+}
+
+/// Satu baris = satu sesi selesai. TANPA skor, nama, jam, atau ID perangkat.
+model SesiSelesai {
+  id      BigInt     @id @default(autoincrement())
+  kelasId String     @map("kelas_id") @db.Uuid
+  kelas   Kelas      @relation(fields: [kelasId], references: [id], onDelete: Cascade)
+  game    String
+  jenjang Jenjang
+  levelId String     @map("level_id")
+  level   Level      @relation(fields: [levelId], references: [id])
+  sumber  SumberSesi
+  tanggal DateTime   @db.Date
+  /// UUID acak per sesi (bukan per perangkat) agar kirim ulang saat offline tidak dihitung ganda.
+  eventId String     @unique @map("event_id") @db.Uuid
+  /// true untuk data demo dari seed.
+  contoh  Boolean    @default(false)
+
+  @@index([kelasId, tanggal])
+  @@map("sesi_selesai")
+}
+
+/// Agregat per kelas per bulan. Ditampilkan ke guru hanya bila kelas sudah ≥ 10 sesi bulan itu.
+model StatistikKartuKelas {
+  kelasId      String   @map("kelas_id") @db.Uuid
+  kelas        Kelas    @relation(fields: [kelasId], references: [id], onDelete: Cascade)
+  kartuId      String   @map("kartu_id")
+  kartu        Kartu    @relation(fields: [kartuId], references: [id])
+  bulan        DateTime @db.Date
+  tampil       Int      @default(0)
+  salahPertama Int      @default(0) @map("salah_pertama")
+
+  @@id([kelasId, kartuId, bulan])
+  @@map("statistik_kartu_kelas")
+}
+
+model JejakAudit {
+  id     BigInt   @id @default(autoincrement())
+  stafId String?  @map("staf_id") @db.Uuid
+  staf   Staf?    @relation(fields: [stafId], references: [id], onDelete: SetNull)
+  aksi   String
+  objek  String?
+  waktu  DateTime @default(now())
+
+  @@index([stafId, waktu])
+  @@map("jejak_audit")
+}

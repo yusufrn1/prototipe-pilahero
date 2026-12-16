@@ -1,0 +1,23 @@
+# Basis data lokal untuk pengembangan. Jalankan: npm run db:naik
+# Port 5433 dipakai agar tidak bentrok dengan PostgreSQL lain di laptop.
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: pilahero-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pilahero
+      POSTGRES_PASSWORD: pilahero_lokal
+      POSTGRES_DB: pilahero
+    ports:
+      - "5433:5432"
+    volumes:
+      - pilahero-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pilahero -d pilahero"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pilahero-data:

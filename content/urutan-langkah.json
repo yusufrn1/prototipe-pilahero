@@ -1,0 +1,32 @@
+[
+  {
+    "id": "perjalanan-botol",
+    "game": "daur",
+    "judul": "Perjalanan botol plastik",
+    "pertanyaan": "Urutkan perjalanan botol plastik. Ketuk langkah pertama dulu.",
+    "langkah": [
+      "Bilas botol",
+      "Pipihkan botol",
+      "Setor ke bank sampah sekolah",
+      "Dicacah di pabrik daur ulang",
+      "Jadi serat untuk kain baru"
+    ],
+    "tip": "Botol yang bersih dan pipih lebih mudah diterima bank sampah.",
+    "jenjang": ["sd", "smp"]
+  },
+  {
+    "id": "perjalanan-kertas",
+    "game": "daur",
+    "judul": "Perjalanan kertas bekas",
+    "pertanyaan": "Urutkan perjalanan kertas bekas sampai jadi kardus baru.",
+    "langkah": [
+      "Kumpulkan kertas yang kering",
+      "Setor ke bank sampah",
+      "Kertas direndam dan dihancurkan jadi bubur",
+      "Bubur kertas dicetak dan dikeringkan",
+      "Jadi kardus atau kertas baru"
+    ],
+    "tip": "Kertas basah atau berminyak merusak bubur kertas, jadi jaga tetap kering.",
+    "jenjang": ["sd", "smp"]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "kode": "BS-PET",
+    "nama": "Plastik PET",
+    "keterangan": "botol minuman bening",
+    "bentuk": "lingkaran",
+    "warna": "#1d6fd1",
+    "kelompokSd": "ditabung",
+    "bankSampah": true,
+    "urutan": 1,
+    "statusData": "contoh",
+    "sumber": "Kode dari wireframe kelompok (WF 11). Belum diverifikasi ke kamus resmi bank sampah mitra."
+  },
+  {
+    "kode": "BS-KRT",
+    "nama": "Kertas dan kardus",
+    "keterangan": "kering dan bersih",
+    "bentuk": "kotak",
+    "warna": "#9a5a14",
+    "kelompokSd": "ditabung",
+    "bankSampah": true,
+    "urutan": 2,
+    "statusData": "contoh",
+    "sumber": "Kode dari wireframe kelompok (WF 11)."
+  },
+  {
+    "kode": "BS-LGM",
+    "nama": "Logam",
+    "keterangan": "kaleng dan tutup logam",
+    "bentuk": "segitiga",
+    "warna": "#545d69",
+    "kelompokSd": "ditabung",
+    "bankSampah": true,
+    "urutan": 3,
+    "statusData": "contoh",
+    "sumber": "Kode dari wireframe kelompok (WF 11)."
+  },
+  {
+    "kode": "BS-MLB",
+    "nama": "Kemasan berlapis",
+    "keterangan": "bungkus mengilap, kotak susu",
+    "bentuk": "segienam",
+    "warna": "#7b35a6",
+    "kelompokSd": "ditabung",
+    "bankSampah": true,
+    "urutan": 4,
+    "statusData": "perlu_cek",
+    "sumber": "Arti BS-MLB ditebak sebagai multilayer. Belum pasti diterima semua bank sampah; cek ke kamus Forum Bank Sampah dan tim KOLASE."
+  },
+  {
+    "kode": "NON",
+    "nama": "Bukan untuk bank sampah",
+    "keterangan": "kompos, residu, atau B3",
+    "bentuk": "wajik",
+    "warna": "#2f7a37",
+    "kelompokSd": "tidak",
+    "bankSampah": false,
+    "urutan": 5,
+    "statusData": "contoh",
+    "sumber": "Pengelompokan desain kelompok."
+  }
+]
